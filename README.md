@@ -28,6 +28,7 @@ I build production SaaS products end to end — from the database schema and API
 | --- | --- | --- |
 | [**turkish-payment-gateways**](https://github.com/burkay-erdem/turkish-payment-gateways) | Type-safe, zero-dependency toolkit for PayTR, iyzico, NestPay (İş Bankası, Akbank…) and Garanti BBVA 3D Secure. Signature verification, money as integers, fully tested. | TypeScript · Node.js · Vitest |
 | [**rental-management-api**](https://github.com/burkay-erdem/rental-management-api) | REST API for landlords: leases, auto-generated rent schedules with yearly increases, oldest-first payment allocation, overdue job, income/expense reports. | NestJS · MongoDB · Docker · Jest |
+| [**rent-tracker-dashboard**](https://github.com/burkay-erdem/rent-tracker-dashboard) | Landlord dashboard for the API above: occupancy, rent collection, overdue tenants and an income/expense chart. Server Components, httpOnly session, demo mode. | Next.js 16 · React 19 · Tailwind CSS 4 |
 
 ---
 
